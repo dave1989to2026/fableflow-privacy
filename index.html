@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Datenschutzerklärung für FableFlow</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a2e;
+      --muted: #4a4a68;
+      --bg: #f8f7fc;
+      --card: #ffffff;
+      --accent: #6b4ce6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f0f0f8;
+        --muted: #b8b8d0;
+        --bg: #12121c;
+        --card: #1e1e2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+    p, li { font-size: 1rem; }
+    ul { padding-left: 1.25rem; }
+    a { color: var(--accent); }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 1rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Datenschutzerklärung</h1>
+    <p class="meta">FableFlow · Stand: Mai 2026</p>
+
+    <div class="card">
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        Verantwortlich für die Datenverarbeitung in der App <strong>FableFlow</strong> ist:
+      </p>
+      <p>
+        Davide Puglia<br />
+        E-Mail: <a href="mailto:davide_puglia@web.de">davide.puglia@web.de</a>
+
+      <h2>2. Überblick</h2>
+      <p>
+        FableFlow ist eine App für interaktive Kindergeschichten. Wir verarbeiten personenbezogene Daten nur,
+        soweit dies für den Betrieb der App, die Speicherung von Fortschritten, optionale Premium-Funktionen
+        und die technische Bereitstellung erforderlich ist.
+      </p>
+
+      <h2>3. Welche Daten wir verarbeiten</h2>
+      <ul>
+        <li><strong>Konto und Anmeldung:</strong> z.&nbsp;B. E-Mail-Adresse und Kennungen von Apple oder Google, wenn du dich anmeldest (Firebase Authentication).</li>
+        <li><strong>Profil und App-Inhalte:</strong> z.&nbsp;B. gewählter Figurenname (Premium), Altersgruppe, Genre, Atmosphäre, generierte Geschichten, Kapitel, Entscheidungen und gespeicherte Spielstände (Cloud Firestore, Firebase Storage).</li>
+        <li><strong>Premium / Abonnement:</strong> Informationen zum Kauf- und Abo-Status über den Apple App Store; technische Zuordnung in unserem Backend (Cloud Functions, Firestore). Zahlungsdaten verarbeitet Apple, nicht wir.</li>
+        <li><strong>Werbung (Free-Version):</strong> Google Mobile Ads kann Geräte- und Werbe-Kennungen verarbeiten, um Anzeigen anzuzeigen.</li>
+        <li><strong>KI-Texte und Bilder:</strong> Für die Generierung von Geschichten und Illustrationen werden Eingaben (z. B. Story-Kontext, Entscheidungen) an KI-Dienste von Google übermittelt.</li>
+        <li><strong>Technische Daten:</strong> z.&nbsp;B. Gerätetyp, App-Version, Fehler- und Nutzungsdaten über Firebase/Google-Infrastruktur zur Stabilität und Sicherheit.</li>
+      </ul>
+
+      <h2>4. Zwecke der Verarbeitung</h2>
+      <ul>
+        <li>Bereitstellung und Verbesserung der App-Funktionen</li>
+        <li>Speichern und Fortsetzen von Geschichten</li>
+        <li>Premium-Funktionen und Abo-Verwaltung</li>
+        <li>Anzeige von Werbung in der kostenlosen Version</li>
+        <li>Sicherheit, Fehleranalyse und Einhaltung rechtlicher Pflichten</li>
+      </ul>
+
+      <h2>5. Rechtsgrundlagen (DSGVO)</h2>
+      <p>Je nach Vorgang stützen wir die Verarbeitung auf:</p>
+      <ul>
+        <li>Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) – Nutzung der App und Premium</li>
+        <li>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) – z.&nbsp;B. wo erforderlich (Werbung, sofern einwilligungspflichtig)</li>
+        <li>Berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO) – Sicherheit, Stabilität, Missbrauchsprävention</li>
+      </ul>
+
+      <h2>6. Empfänger und Drittanbieter</h2>
+      <p>Daten können an folgende Kategorien von Empfängern übermittelt werden:</p>
+      <ul>
+        <li><strong>Google / Firebase</strong> (Hosting, Datenbank, Authentifizierung, Speicher, Functions) – u.&nbsp;a. in der EU/über Standardvertragsklauseln, je nach Konfiguration</li>
+        <li><strong>Apple</strong> (Sign in with Apple, In-App-Käufe, TestFlight)</li>
+        <li><strong>Google</strong> (Sign-In, Werbung, Gemini/KI-Dienste)</li>
+      </ul>
+      <p>Weitere Informationen findest du in den Datenschutzhinweisen der jeweiligen Anbieter.</p>
+
+      <h2>7. Speicherdauer</h2>
+      <p>
+        Wir speichern Daten, solange dein Konto besteht und du die App nutzt, sowie solange gesetzliche
+        Aufbewahrungspflichten bestehen. Du kannst die Löschung deines Kontos bzw. gespeicherter Daten
+        per E-Mail anfordern (siehe Kontakt).
+      </p>
+
+      <h2>8. Kinder</h2>
+      <p>
+        Die App richtet sich an Familien und Kinder im Sinne kindgerechter Inhalte. Wir erheben nicht
+        wissentlich mehr Daten, als für den Betrieb nötig ist. Eltern/Erziehungsberechtigte können uns
+        bei Fragen zur Datenverarbeitung kontaktieren.
+      </p>
+
+      <h2>9. Deine Rechte</h2>
+      <p>Du hast u.&nbsp;a. das Recht auf:</p>
+      <ul>
+        <li>Auskunft, Berichtigung, Löschung</li>
+        <li>Einschränkung der Verarbeitung und Datenübertragbarkeit</li>
+        <li>Widerspruch gegen bestimmte Verarbeitungen</li>
+        <li>Widerruf erteilter Einwilligungen</li>
+        <li>Beschwerde bei einer Aufsichtsbehörde</li>
+      </ul>
+
+      <h2>10. Änderungen</h2>
+      <p>
+        Wir können diese Datenschutzerklärung anpassen, wenn sich die App oder rechtliche Anforderungen ändern.
+        Die aktuelle Version ist unter dieser URL abrufbar.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
